@@ -1,1 +1,3 @@
-This is a custom sidebar. 
+This is a custom sidebar. Scrum Alliance believes this makes the most sense for the Scrum Community. The Scrum Guide is based on the principles on which Scrum was founded. It offers Scrum practitioners worldwide, a common standard and understanding of the foundations of Scrum. This collaboration adds real value and can only benefit everyone practicing, or considering practicing Scrum.  - See more at: https://www.scrumalliance.org/why-scrum/scrum-guide#sthash.BfFFV7L0.dpuf
+
+### Scrum
